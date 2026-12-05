@@ -31,6 +31,8 @@ I run a team of 14 specialized Grok Bots. Each one has a single job, works on a 
 - **Wreck**: organizes the paperwork, insurance claims and records after a car accident.
 - **Home Rebuild**: a dedicated planning space for a future home rebuild, kept idle until I'm ready.
 
+**Full write-ups of each bot, with share links:** [bots/](bots/README.md)
+
 ## How I build
 
 - One bot, one job, with clear rules about what it must never do.
